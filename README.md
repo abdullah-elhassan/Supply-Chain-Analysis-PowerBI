@@ -22,8 +22,9 @@ The dataset contains **100 product records** and 24 columns.
 
 1. **Data Cleaning & Preparation**
    - Cleaned and transformed the dataset using Power Query.
-   - Corrected data types and handled missing values.
+   - Corrected data types.
    - Standardized unspecified values.
+   - Replaced supplier codes (Supplier 1–5) with sample names for readability.
 
 2. **Calculated Columns**
    - Total Costs
@@ -69,7 +70,7 @@ The dataset contains **100 product records** and 24 columns.
 ![Products Analysis](screenshots/05-products-analysis.JPG)
 
 ## Project Demo
-[Watch the project demo on LinkedIn](https://www.linkedin.com/posts/abdullah-elhassan_powerbi-supplychainanalytics-dataanalytics-ugcPost-7345868024123453441-E8d_/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADyYnc8BlDgAvZFTv5wfwCeB488GtU_faFo)
+[Watch the project demo on LinkedIn](https://www.linkedin.com/posts/abdullah-elhassan_powerbi-supplychainanalytics-dataanalytics-ugcPost-7345868024123453441-E8d_/)
 
 ## Key Results
 - Total revenue reached approximately **577.6K**, with total costs of approximately **58.2K**.
